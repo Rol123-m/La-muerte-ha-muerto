@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La muerte ha muerto — Sermón 1 Corintios 15</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --bg: #f8f6f2;
+      --card: #ffffff;
+      --muted: #5d5047;
+      --accent: #8b2c2d;
+      --accent-2: #b1624b;
+      --accent-light: #fef3f2;
+      --gold: #c9a87b;
+      --dark-text: #2e2a27;
+      --maxw: 1200px;
+      --shadow: 0 15px 35px rgba(60, 40, 30, 0.12);
+      --shadow-light: 0 6px 18px rgba(0, 0, 0, 0.05);
+      --border-radius: 20px;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(145deg, var(--bg) 0%, #efe8df 100%);
+      color: var(--dark-text);
+      line-height: 1.65;
+      scroll-behavior: smooth;
+    }
+    
+    .container {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 20px 24px;
+    }
+    
+    /* Header */
+    .sermon-header {
+      text-align: center;
+      padding: 30px 0 20px;
+      border-bottom: 2px solid rgba(139, 44, 45, 0.2);
+      margin-bottom: 35px;
+      position: relative;
+    }
+    
+    .church-name {
+      font-family: 'Merriweather', serif;
+      font-size: 28px;
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+    
+    .church-motto {
+      font-size: 15px;
+      color: var(--accent-2);
+      font-weight: 500;
+      margin-top: 6px;
+      letter-spacing: 1px;
+    }
+    
+    .header-icon {
+      position: absolute;
+      top: 25px;
+      right: 20px;
+      font-size: 28px;
+      color: var(--gold);
+    }
+    
+    /* Hero Section */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 30px;
+      background: linear-gradient(120deg, rgba(139, 44, 45, 0.04), rgba(177, 98, 75, 0.02));
+      border-radius: var(--border-radius);
+      padding: 40px 35px;
+      margin-bottom: 45px;
+      border: 1px solid rgba(139, 44, 45, 0.15);
+      box-shadow: var(--shadow-light);
+    }
+    
+    @media (min-width: 768px) {
+      .hero {
+        grid-template-columns: 1.3fr 1fr;
+      }
+    }
+    
+    .hero-content h1 {
+      font-family: 'Merriweather', serif;
+      font-size: 48px;
+      font-weight: 900;
+      color: var(--accent);
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+    
+    .eyebrow {
+      display: inline-block;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      padding: 6px 16px;
+      border-radius: 30px;
+      margin-bottom: 20px;
+    }
+    
+    .lead {
+      font-size: 1.2rem;
+      color: var(--muted);
+      margin-bottom: 25px;
+      font-weight: 400;
+      border-left: 3px solid var(--gold);
+      padding-left: 20px;
+    }
+    
+    .hero-image {
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      min-height: 280px;
+      background: linear-gradient(135deg, #2c2a27, #4a3e36);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .hero-placeholder {
+      text-align: center;
+      color: white;
+      padding: 30px;
+    }
+    
+    .hero-placeholder i {
+      font-size: 70px;
+      margin-bottom: 20px;
+      color: var(--gold);
+    }
+    
+    .hero-placeholder h3 {
+      font-family: 'Merriweather', serif;
+      font-size: 28px;
+      font-weight: 700;
+    }
+    
+    /* Magazine Layout */
+    .magazine-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+    
+    @media (min-width: 992px) {
+      .magazine-layout {
+        grid-template-columns: 2fr 1fr;
+      }
+    }
+    
+    /* Cards */
+    .card {
+      background: var(--card);
+      border-radius: var(--border-radius);
+      padding: 32px;
+      margin-bottom: 32px;
+      box-shadow: var(--shadow-light);
+      transition: all 0.25s ease;
+      border-left: 5px solid transparent;
+    }
+    
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+      border-left-color: var(--accent);
+    }
+    
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 25px;
+      border-bottom: 1px solid rgba(139, 44, 45, 0.1);
+      padding-bottom: 18px;
+    }
+    
+    .card-number {
+      background: var(--accent);
+      color: white;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 20px;
+      box-shadow: 0 6px 12px rgba(139, 44, 45, 0.25);
+    }
+    
+    .card-title {
+      font-family: 'Merriweather', serif;
+      font-size: 28px;
+      font-weight: 800;
+      color: #2c2a27;
+      margin: 0;
+    }
+    
+    .card-subtitle {
+      font-family: 'Merriweather', serif;
+      font-size: 22px;
+      color: var(--accent-2);
+      margin: 25px 0 15px;
+      border-left: 4px solid var(--gold);
+      padding-left: 16px;
+    }
+    
+    .scripture {
+      background: var(--accent-light);
+      padding: 22px;
+      border-radius: 18px;
+      font-family: 'Merriweather', serif;
+      font-size: 1rem;
+      margin: 25px 0;
+      border-left: 4px solid var(--accent);
+      color: #3b2c28;
+    }
+    
+    .quote {
+      border-left: 4px solid var(--accent);
+      background: #fefaf7;
+      padding: 20px 28px;
+      margin: 28px 0;
+      border-radius: 12px;
+      font-style: normal;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+    }
+    
+    .quote-text {
+      font-family: 'Merriweather', serif;
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    
+    .quote-ref {
+      text-align: right;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    
+    .two-columns {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      margin: 25px 0;
+    }
+    
+    @media (min-width: 700px) {
+      .two-columns {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    
+    .highlight {
+      background: linear-gradient(120deg, rgba(201,168,123,0.12), transparent);
+      padding: 18px;
+      border-radius: 16px;
+      margin: 20px 0;
+    }
+    
+    .interactive {
+      background: linear-gradient(135deg, #fef5f0, #fff7f2);
+      border-radius: 16px;
+      padding: 24px;
+      margin: 30px 0;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.2s;
+      border: 1px solid rgba(139, 44, 45, 0.2);
+    }
+    
+    .interactive:hover {
+      background: #fcece7;
+      transform: scale(1.01);
+    }
+    
+    .interactive-title {
+      font-weight: 800;
+      font-size: 1.3rem;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    
+    /* Sidebar */
+    .sidebar-card {
+      background: var(--card);
+      border-radius: var(--border-radius);
+      padding: 28px;
+      margin-bottom: 32px;
+      box-shadow: var(--shadow-light);
+      border-top: 4px solid var(--gold);
+    }
+    
+    .sidebar-title {
+      font-family: 'Merriweather', serif;
+      font-size: 24px;
+      color: var(--accent);
+      margin-bottom: 20px;
+      border-left: 3px solid var(--accent-2);
+      padding-left: 14px;
+    }
+    
+    .tag {
+      background: var(--accent-light);
+      color: var(--accent);
+      padding: 6px 14px;
+      border-radius: 40px;
+      font-size: 13px;
+      font-weight: 600;
+      display: inline-block;
+      margin: 4px;
+    }
+    
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      text-align: center;
+      margin: 30px 0;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    
+    .stat-number {
+      font-family: 'Merriweather', serif;
+      font-size: 38px;
+      font-weight: 900;
+      color: var(--accent);
+    }
+    
+    .footer {
+      text-align: center;
+      padding: 40px 0 25px;
+      margin-top: 40px;
+      border-top: 1px solid rgba(139, 44, 45, 0.2);
+      color: var(--muted);
+    }
+    
+    @media (max-width: 768px) {
+      .hero-content h1 { font-size: 34px; }
+      .card-title { font-size: 24px; }
+      .card { padding: 24px; }
+      .container { padding: 16px; }
+    }
+    
+    .fade-in {
+      animation: fadeUp 0.7s ease forwards;
+    }
+    
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .delay-1 { animation-delay: 0.05s; opacity: 0; animation-fill-mode: forwards; }
+    .delay-2 { animation-delay: 0.1s; opacity: 0; animation-fill-mode: forwards; }
+    .delay-3 { animation-delay: 0.2s; opacity: 0; animation-fill-mode: forwards; }
+    .delay-4 { animation-delay: 0.3s; opacity: 0; animation-fill-mode: forwards; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header class="sermon-header">
+    <div class="church-name">Iglesia Bautista de Sola</div>
+    <div class="church-motto">Solo Cristo Salva · Solo Él Vence la Muerte</div>
+    <div class="header-icon"><i class="fas fa-cross"></i></div>
+  </header>
+
+  <section class="hero fade-in delay-1">
+    <div class="hero-content">
+      <span class="eyebrow"><i class="fas fa-church"></i> 1 Corintios 15:53-58</span>
+      <h1>La muerte ha muerto</h1>
+      <p class="lead">Al resucitar, Cristo venció de una vez y para siempre la muerte, asegurando así la esperanza de resucitar y estar por siempre con él.</p>
+      <div class="scripture" style="background: #fff0e8;">
+        <i class="fas fa-bible" style="margin-right: 12px; color: var(--accent);"></i> «Sorbida es la muerte en victoria. ¿Dónde está, oh muerte, tu victoria? ¿Dónde está, oh muerte, tu aguijón?» (1 Corintios 15:54-55)
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="hero-placeholder">
+        <i class="fas fa-tombstone-alt"></i>
+        <h3>Tumba Vacía</h3>
+        <p>«No está aquí, ha resucitado»<br> Lucas 24:6</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats fade-in delay-2">
+    <div class="stat-item"><div class="stat-number">155.520</div><div>personas mueren diariamente</div></div>
+    <div class="stat-item"><div class="stat-number">56M</div><div>muertes al año promedio</div></div>
+    <div class="stat-item"><div class="stat-number">1</div><div>Resucitado: Cristo Jesús</div></div>
+  </div>
+
+  <div class="magazine-layout">
+    <main>
+      <!-- Introducción real -->
+      <div class="card fade-in delay-2">
+        <div class="card-header">
+          <div class="card-number">1</div>
+          <h2 class="card-title">Algo que nos une a todos</h2>
+        </div>
+        <p>Hay algo que nos une por igual: un evento que hace que el rico no confíe en sus riquezas, y que al pobre no le duela su pobreza. La muerte nos recuerda cuán tontos somos al administrar el tiempo. Nos hace desear haber dicho y hecho muchas cosas que ya no podremos hacer. La juventud es cosa del ayer… hablo de la muerte.</p>
+        <p>Unas 155.520 personas mueren diariamente, un 41% de los nacimientos. No podemos escapar de esta realidad, pero para el creyente la muerte no es el final, sino el comienzo. <strong>El viaje no termina en el sepulcro, es la puerta que nos lleva a casa.</strong> «El vivir es Cristo, y el morir es ganancia» (Filipenses 1:21).</p>
+        <div class="quote">
+          <div class="quote-text">"¿Por qué buscáis entre los muertos al que vive? No está aquí, sino que ha resucitado."</div>
+          <div class="quote-ref">Lucas 24:5–6</div>
+        </div>
+        <p><strong>Proposición:</strong> Al resucitar, Cristo venció de una vez y para siempre la muerte, asegurando la esperanza de resucitar y estar por siempre con Él.</p>
+      </div>
+
+      <!-- Contexto Corinto -->
+      <div class="card fade-in delay-2">
+        <div class="card-header">
+          <div class="card-number">2</div>
+          <h2 class="card-title">Corinto: un espejo del siglo XXI</h2>
+        </div>
+        <p>La iglesia en Corinto era espiritualmente inmadura, carnal, encubría el pecado, había desorden en los cultos. Tenían dones pero carecían de vida espiritual. Pablo termina su carta llevándolos al comienzo: recordar el evangelio. En los momentos oscuros, recuerda el evangelio. Cuando el matrimonio cruje, cuando los hijos se rebelan, cuando la iglesia duele, el evangelio es el camino entero.</p>
+        <p>Algunos negaban la resurrección. Pablo responde con contundencia: <em>si Cristo no resucitó, nuestra fe es vana, aún estamos en nuestros pecados.</em> Pero Cristo ha resucitado, y su victoria garantiza nuestra resurrección.</p>
+      </div>
+
+      <!-- La muerte de la muerte -->
+      <div class="card fade-in delay-3">
+        <div class="card-header">
+          <div class="card-number">3</div>
+          <h2 class="card-title">La muerte de la muerte</h2>
+        </div>
+        <p>«Cuando lo corruptible se revista de incorruptible, y lo mortal de inmortalidad, entonces se cumplirá: <strong>La muerte ha sido devorada por la victoria</strong>» (1 Corintios 15:54). El verbo griego significa "tragar, absorber". Así como la tierra sedienta absorbe el agua, la victoria de Cristo absorberá por completo a la muerte. Pedro usa la misma palabra para el diablo que ruge buscando a quien devorar, pero ahora Cristo, el León de Judá, ha devorado al devorador.</p>
+        <div class="two-columns">
+          <div><i class="fas fa-scroll" style="color: var(--accent);"></i> <strong>Oseas 13:14</strong><br>«Oh muerte, yo seré tu muerte; seré tu destrucción, oh Seol». Dios le dijo a la muerte: Yo seré tu muerte. Profecía cumplida en Cristo.</div>
+          <div><i class="fas fa-dove"></i> <strong>Isaías 25:8</strong><br>«Destruirá a la muerte para siempre; enjugará el Señor toda lágrima». Primero destruye la muerte, luego enjuga las lágrimas.</div>
+        </div>
+        <div class="highlight">
+          <i class="fas fa-bug" style="margin-right: 10px;"></i> El aguijón de la muerte es el pecado, y el poder del pecado es la ley. Pero Cristo guardó la ley perfectamente, y en la cruz nuestros pecados fueron perdonados. La muerte sigue ahí, <strong>pero su aguijón se quedó clavado en Cristo.</strong> Una avispa sin aguijón: zumba, da miedo, pero no puede dañar.
+        </div>
+        <p>La causa de la muerte es el pecado (Romanos 5:12). Cada ser humano es su propio Adán. Pero Cristo resucitó, y al tercer día la muerte fue derrotada. Cada domingo la iglesia celebra: la muerte ha muerto.</p>
+      </div>
+
+      <!-- Implicaciones maravillosas -->
+      <div class="card fade-in delay-3">
+        <div class="card-header">
+          <div class="card-number">4</div>
+          <h2 class="card-title">No fuimos creados para morir</h2>
+        </div>
+        <p>Dios puso eternidad en el corazón del hombre. Por eso la muerte nos resulta ajena, violenta. El dolor ante un ataúd es la protesta de nuestro ser contra algo que no debió ser. La muerte une a toda la humanidad: ricos, pobres, reyes y siervos. Pero para el cristiano, la muerte dejó de ser un adiós: se ha convertido en un <strong>"hasta pronto, nos vemos arriba"</strong>. No es el final, es la llegada a casa.</p>
+        <div class="quote">
+          <div class="quote-text">"Un niño en la oscuridad puede tener miedo. Pero si su padre enciende la luz, el miedo se va. Cristo ha encendido la luz de la resurrección, y la oscuridad de la muerte ya no tiene poder para asustarnos."</div>
+        </div>
+        <p><strong>No debemos temer a la muerte</strong>; podemos temer al proceso doloroso de una enfermedad, pero jamás a la muerte misma. Cristo la ha vencido.</p>
+      </div>
+
+      <!-- Peleando desde la victoria -->
+      <div class="card fade-in delay-4">
+        <div class="card-header">
+          <div class="card-number">5</div>
+          <h2 class="card-title">Peleando desde la Victoria</h2>
+        </div>
+        <p>«¡Gracias a Dios, que nos da la victoria por medio de nuestro Señor Jesucristo!» (1 Corintios 15:57). Pablo no lucha por ganar la batalla, sino que <strong>celebra una batalla ya ganada</strong>. La resurrección prueba que Jesús es el Hijo de Dios con poder, tiene poder para perdonar pecados y darnos vida eterna. Si Cristo no resucitó, nuestra fe es ilusoria (1 Corintios 15:14,17,19,32). Pero la tumba está vacía. La vida con propósito comienza al pie del sepulcro vacío.</p>
+        <p>No basta con creer en la cruz: debemos creer que Jesús resucitó. Romanos 10:9: «Si confesares con tu boca que Jesús es el Señor, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo».</p>
+        <div class="interactive" onclick="toggleTestimonio()">
+          <div class="interactive-title"><i class="fas fa-microphone-alt"></i> Testimonio: Gary Habermas</div>
+          <p>Ateo duro que investigó la resurrección para refutarla, las evidencias lo llevaron a Cristo. Hizo una prueba: "si Dios existe, que derribe ese árbol". Esa noche una tormenta derribó el árbol. Conoció al Resucitado.</p>
+          <div id="habermasDetail" style="display:none; margin-top: 15px; font-size: 0.9rem;">La señal de Jonás: como Jonás estuvo tres días en el vientre del gran pez, así el Hijo del Hombre estaría tres días en el corazón de la tierra. La resurrección es la señal definitiva. Jesús dijo: «Destruid este templo, y en tres días lo levantaré». Hablaba del templo de su cuerpo.</div>
+        </div>
+      </div>
+
+      <!-- Nuestro trabajo no es en vano -->
+      <div class="card fade-in delay-4">
+        <div class="card-header">
+          <div class="card-number">6</div>
+          <h2 class="card-title">Por tanto: firmes, constantes, creciendo</h2>
+        </div>
+        <p>«Por lo tanto, mis queridos hermanos, manténganse firmes e inconmovibles, progresando siempre en la obra del Señor, conscientes de que su trabajo en el Señor no es en vano» (1 Corintios 15:58). Firmes en el evangelio que recibieron: Cristo murió por nuestros pecados, fue sepultado y resucitó al tercer día. Constantes, porque la falta de motivación es causa de inconstancia. Y creciendo siempre en la obra del Señor, no en la nuestra.</p>
+        <div class="highlight">
+          <i class="fas fa-seedling"></i> «Cada oración que haces, cada visita, cada sermón, cada lágrima por el reino, nada se pierde. Todo permanece. Porque la muerte ha muerto, nuestro trabajo tiene eco eterno.»
+        </div>
+        <p>El llamado es a trabajar para la eternidad: predicar el evangelio, usar los dones, hacer tesoros en los cielos. Carey dijo: «Espera grandes cosas de Dios; intenta grandes cosas para Dios». Invierte en lo que la muerte no puede tocar.</p>
+      </div>
+
+      <!-- Conclusión: no es en vano -->
+      <div class="card fade-in delay-4">
+        <div class="card-header">
+          <div class="card-number">7</div>
+          <h2 class="card-title">Conclusión: No es en vano, porque la muerte ha muerto</h2>
+        </div>
+        <p>Eclesiastés decía: «Vanidad de vanidades, todo es vanidad». Debajo del sol, aparte de Dios, nada tiene sentido. La muerte unía a todos por igual, era frustración. Pero en Cristo, la promesa se ha cumplido: <strong>no hay nada que hagas para Cristo que sea en vano.</strong> Más allá del sol, nuestra labor no es vana. Cuando te exploten por tu fe, cuando tu familia te rechace, cuando sirvas sin reconocimiento: <em>no es en vano.</em></p>
+        <div class="quote">
+          <div class="quote-text">"Nuestro efímero paso por esta tierra tiene un sentido y un propósito. Más allá del sol nos espera nuestra verdadera casa, nuestro Padre, nuestra ciudad. Frente al sepulcro vacío, nuestra vida ha encontrado el propósito. Sirve a Dios con todas tus fuerzas, vive para la eternidad, porque la muerte ha muerto."</div>
+          <div class="quote-ref">— Rolando Y. Desdín García</div>
+        </div>
+        <p><strong>La muerte ha sido devorada por la victoria.</strong> Ya no hay aguijón. Por eso nos reunimos cada domingo: celebramos la resurrección de Cristo y la muerte de la muerte. Aleluya.</p>
+      </div>
+    </main>
+
+    <!-- Sidebar -->
+    <aside>
+      <div class="sidebar-card fade-in delay-2">
+        <h3 class="sidebar-title"><i class="fas fa-trophy"></i> Victoria Absoluta</h3>
+        <p>«Cristo, su victoria fue absoluta. Alejandro Magno conquistó el mundo y murió a los 32 años. Napoleón dominó Europa, murió en el exilio. Pero hubo uno que salió victorioso: Jesús, el Resucitado.»</p>
+        <div style="margin-top: 20px;"><span class="tag">Resurrección</span> <span class="tag">Inmortalidad</span> <span class="tag">Cuerpo incorruptible</span></div>
+      </div>
+
+      <div class="sidebar-card fade-in delay-3">
+        <h3 class="sidebar-title"><i class="fas fa-dove"></i> El aguijón quitado</h3>
+        <p>El pecado era el aguijón, la ley le daba poder. Pero Cristo cumplió la ley y perdonó el pecado. Ahora la muerte no tiene poder sobre el creyente. «¿Dónde está, oh muerte, tu victoria?»</p>
+        <div class="scripture" style="margin-top: 18px; font-size: 0.9rem;">Oseas 13:14 • Isaías 25:8 • 1 Corintios 15:55-57</div>
+      </div>
+
+      <div class="sidebar-card fade-in delay-3">
+        <h3 class="sidebar-title"><i class="fas fa-hand-peace"></i> Aplicaciones</h3>
+        <ul style="padding-left: 20px;">
+          <li>No fuimos creados para morir, sino para vida eterna.</li>
+          <li>No temas a la muerte: Cristo le quitó el horror.</li>
+          <li>Vive para la eternidad, invierte en el Reino.</li>
+          <li>Permanece firme en el evangelio: Cristo murió y resucitó.</li>
+          <li>Tu trabajo en el Señor no es en vano.</li>
+        </ul>
+      </div>
+
+      <div class="sidebar-card fade-in delay-4">
+        <h3 class="sidebar-title"><i class="fas fa-church"></i> Domingo: día de la victoria</h3>
+        <p>La iglesia primitiva dejó de reunirse el sábado (día de reposo) y comenzó a reunirse el domingo: el día del Señor, el día de la resurrección. No fue un cambio de calendario, fue una declaración de guerra: <strong>la muerte ha sido derrotada.</strong> Cada domingo es un pequeño día de resurrección.</p>
+        <div style="margin-top: 18px;"><i class="fas fa-bible"></i> «Si Cristo no resucitó, vana es nuestra fe; mas ahora Cristo ha resucitado, primicias de los que durmieron.»</div>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p><i class="fas fa-cross"></i> «La muerte ha muerto» — basado en 1 Corintios 15:53-58</p>
+    <p>Predicado por Rolando Y. Desdín García | Iglesia Bautista de Sola</p>
+    <p style="margin-top: 18px; font-size: 14px;">"Porque lo corruptible debe revestirse de incorruptible, y lo mortal de inmortalidad. Entonces se cumplirá: ¡La muerte ha sido devorada por la victoria!"</p>
+  </footer>
+</div>
+
+<script>
+  function toggleTestimonio() {
+    const el = document.getElementById('habermasDetail');
+    if (el.style.display === 'none' || el.style.display === '') {
+      el.style.display = 'block';
+    } else {
+      el.style.display = 'none';
+    }
+  }
+  // Interactividad adicional en todas las .interactive
+  document.querySelectorAll('.interactive').forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      const hiddenDiv = this.querySelector('div[id^="habermas"]');
+      if (hiddenDiv) {
+        if (hiddenDiv.style.display === 'none') hiddenDiv.style.display = 'block';
+        else hiddenDiv.style.display = 'none';
+      }
+    });
+  });
+</script>
+</body>
+</html>
